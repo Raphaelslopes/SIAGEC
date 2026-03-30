@@ -1,0 +1,5 @@
+{
+  "name": "SIAGEC - Sistema de Engenharia Clínica",
+  "description": "Gestão completa de ativos hospitalares, ordens de serviço e checklists com sincronização em nuvem via Supabase.",
+  "requestFramePermissions": []
+}
